@@ -1,0 +1,13 @@
+Flask
+sounddevice
+webrtcvad-wheels
+requests
+websocket-client
+openai
+elevenlabs
+python-dotenv
+pyaudio
+soundfile
+numpy
+scipy
+pyvts
